@@ -1,4 +1,4 @@
-# Product brief — Monthly Repo Triage
+# Product brief: Monthly Repo Triage
 
 ## What this is
 
@@ -6,9 +6,9 @@ A control-plane repo that scores, calibrates, and audits the active
 portfolio of side-project repos once a month. The output is a single
 markdown memo (`repo_triage/YYYY-MNN.md`) that names exactly:
 
-- **2 ATTEND** repos — next month's shipping attention goes here
-- **3 RETIRE** repos — archived; revival requires a written rationale
-- **rest FREEZE** — alive, no attention this month
+- **2 ATTEND** repos: next month's shipping attention goes here
+- **3 RETIRE** repos: archived; revival requires a written rationale
+- **rest FREEZE**: alive, no attention this month
 
 Plus a deltas-vs-prior section, a rubric pin, and four merge gates.
 
@@ -25,7 +25,7 @@ Plus a deltas-vs-prior section, a rubric pin, and four merge gates.
 ## Why it exists
 
 Portfolio attention drifts to whichever repo emitted the most recent
-emotionally salient signal — a green CI, a kind reply, a new idea at
+emotionally salient signal: a green CI, a kind reply, a new idea at
 breakfast. The result is a portfolio where the loudest repo wins
 attention, not the one that most needs it.
 
@@ -62,7 +62,7 @@ RETIRE.
 
 1. The first memo (`repo_triage/2026-M07.md`) passes all four gates on
    CI without manual intervention.
-2. The memo is readable cold by someone with no prior context — the
+2. The memo is readable cold by someone with no prior context: the
    rubric pin, the bucket lists, and the rationale lines stand alone.
 3. The next factory run can pick up the "Next feature queue" in
    `STATUS.md` without further briefing.

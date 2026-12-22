@@ -1,4 +1,4 @@
-# DEC-0001 — Bundle rubric, CLI, gates, and first memo into v0.1
+# DEC-0001: Bundle rubric, CLI, gates, and first memo into v0.1
 
 - **Status**: Accepted
 - **Date**: 2026-06-22
@@ -8,9 +8,9 @@
 
 Spec 0001 sketched the v0 work as three sequential PRs:
 
-1. PR A — `rules/v0.md` plus the scoring-stub template emitter.
-2. PR B — the memo renderer plus the four merge gates.
-3. PR C — the first hand-filled month and the rendered memo.
+1. PR A: `rules/v0.md` plus the scoring-stub template emitter.
+2. PR B: the memo renderer plus the four merge gates.
+3. PR C: the first hand-filled month and the rendered memo.
 
 Each PR was supposed to be independently mergeable. The intent was
 that PR A could be reviewed without committing to a specific
@@ -38,17 +38,17 @@ v0.1 ships all three pieces in one PR. The first memo
 (`repo_triage/2026-M07.md`) is what calibrates the rubric and the
 gates. If the first hand-filled pass had surfaced a factor that
 collapsed to the same value across all 20 repos, that factor would
-have been removed before v0.1 landed — not in a follow-up.
+have been removed before v0.1 landed, not in a follow-up.
 
 The atomic-shipped pieces:
 
-- `rules/v0.md` — the 5-factor rubric
-- `src/repo_triage/` — the Python package with CLI subcommands
-- `schemas/{scoring,memo}.schema.json` — front-matter contracts
-- `scoring/2026-M07/` — 20 hand-filled stubs
-- `repo_triage/2026-M07.md` — the rendered memo
-- `data/ledger/runs.jsonl` — machine-readable record of the run
-- `.github/workflows/ci.yml` — CI runs all four gates on the M07 memo
+- `rules/v0.md`: the 5-factor rubric
+- `src/repo_triage/`: the Python package with CLI subcommands
+- `schemas/{scoring,memo}.schema.json`: front-matter contracts
+- `scoring/2026-M07/`: 20 hand-filled stubs
+- `repo_triage/2026-M07.md`: the rendered memo
+- `data/ledger/runs.jsonl`: machine-readable record of the run
+- `.github/workflows/ci.yml`: CI runs all four gates on the M07 memo
 
 ## Consequences
 
@@ -64,7 +64,7 @@ spec ledger at `specs/0002-design/`, which keeps the rationale for
 each piece self-contained.
 
 **Followups locked in by this decision.** The "Next feature queue"
-section of `STATUS.md` lists the items deferred to v0.2 — the
+section of `STATUS.md` lists the items deferred to v0.2: the
 `repo-triage diff` subcommand, the pluggable voice-lint rules file,
 and the `repo-triage ledger-append` automation. These were considered
 in scope for v0.1 and explicitly deferred.

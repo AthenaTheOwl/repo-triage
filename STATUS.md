@@ -1,4 +1,4 @@
-# STATUS — Monthly Repo Triage
+# STATUS: Monthly Repo Triage
 
 Last updated: 2026-06-22
 
@@ -28,7 +28,7 @@ Last updated: 2026-06-22
   obvious marketing/antithetical-reversal patterns and nothing else.
 - `validate_schemas` validates the memo front-matter and scoring stubs
   against the two JSON schemas, but does not cross-check that every
-  repo listed in the memo appears in `config/portfolio.yaml` — that
+  repo listed in the memo appears in `config/portfolio.yaml`. That
   cross-check lives in `enforce_counts`.
 - The portfolio file is the canonical source; there is no auto-sync
   from a GitHub org list. Adding/removing a repo is a manual PR.

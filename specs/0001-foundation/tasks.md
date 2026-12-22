@@ -1,6 +1,6 @@
-# Spec 0001 — Tasks (Repo Triage)
+# Spec 0001: Tasks (Repo Triage)
 
-First PR (the scaffold — this commit):
+First PR (the scaffold, this commit):
 
 - [x] R-RTG-001 scaffold: README + LICENSE + AGENTS.md + .gitignore
 - [x] R-RTG-001 specs/0001-foundation/{requirements,design,tasks,acceptance}.md
@@ -8,8 +8,8 @@ First PR (the scaffold — this commit):
 
 Second + third PRs (collapsed into v0.1; see `specs/0002-rubric-and-first-memo/`):
 
-- [x] R-RTG-002 `rules/v0.md` — 5-factor rubric, 0-3 bands, definitions
-- [x] R-RTG-011 `config/portfolio.yaml` — list of active portfolio repos
+- [x] R-RTG-002 `rules/v0.md`: 5-factor rubric, 0-3 bands, definitions
+- [x] R-RTG-011 `config/portfolio.yaml`: list of active portfolio repos
 - [x] R-RTG-003 `schemas/scoring.schema.json`
 - [x] R-RTG-006 `scripts/score_template.py` emits stubs
 - [x] tests for the template emitter

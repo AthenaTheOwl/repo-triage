@@ -1,4 +1,4 @@
-# Spec 0001 — Acceptance (Repo Triage)
+# Spec 0001: Acceptance (Repo Triage)
 
 v0 (this scaffold PR) is done when:
 

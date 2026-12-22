@@ -1,4 +1,4 @@
-# Spec 0002 — Tasks
+# Spec 0002: Tasks
 
 This PR (v0.1):
 
