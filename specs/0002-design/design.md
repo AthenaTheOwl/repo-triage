@@ -1,11 +1,11 @@
-# Spec 0002 — Design
+# Spec 0002: Design
 
 ## Why one PR instead of three
 
 The original spec 0001 staged this as three PRs: (a) rubric + scoring
 template, (b) memo renderer + gates, (c) first memo. Shipping (a)
 alone would have locked in the rubric file shape without a falsifiable
-referent — there would be no memo against which to check whether the
+referent: there would be no memo against which to check whether the
 factor keys, the band definitions, or the schema cardinalities held
 up. So v0.1 ships all three at once and uses the first memo to
 pressure test the design. The rationale is also recorded as a formal
@@ -27,7 +27,7 @@ src/repo_triage/
 
 A second copy of the entry-point filenames lives at the repo root
 under ``repo_triage/`` (``cli.py``, ``score.py``, ``ledger.py``,
-``report.py``). These are documentation shims — they do not contain
+``report.py``). These are documentation shims. They do not contain
 business logic. They exist because:
 
 1. The factory contract gate expects those filenames at the repo
@@ -127,5 +127,5 @@ machine-readable consumer surface for the CDCP control-plane work.
   bucketing is sorted by ``(-composite, slug)``; the YAML
   front-matter is dumped with ``sort_keys=False`` so the ordering is
   the one the renderer chose, not alphabetical.
-- The hand-filled scoring is not deterministic — a person's judgment
+- The hand-filled scoring is not deterministic, since a person's judgment
   is the input by design.

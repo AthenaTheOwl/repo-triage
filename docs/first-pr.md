@@ -17,26 +17,26 @@ forcing-function output gets written.
 
 New:
 
-- `pyproject.toml` — Python 3.11, `uv`, `pyyaml`, `pydantic`,
+- `pyproject.toml`: Python 3.11, `uv`, `pyyaml`, `pydantic`,
   `jsonschema`, `click`
-- `rules/v0.md` — the 5-factor rubric, definitions, 0-3 bands
-- `config/portfolio.yaml` — initial list of active portfolio repos
+- `rules/v0.md`: the 5-factor rubric, definitions, 0-3 bands
+- `config/portfolio.yaml`: initial list of active portfolio repos
   (cross-referenced against `user_repo_portfolio.md` in the user's
   memory)
 - `schemas/scoring.schema.json`
-- `scripts/score_template.py` — emits one stub per repo into
+- `scripts/score_template.py`: emits one stub per repo into
   `scoring/<month>/<repo>.md`
 - `scoring/.gitkeep`
-- `tests/fixtures/portfolio_min.yaml` — small fixture
+- `tests/fixtures/portfolio_min.yaml`: small fixture
 - `tests/test_score_template.py`
-- `tests/test_rubric_referenced.py` — asserts every factor in v0.md is
+- `tests/test_rubric_referenced.py`: asserts every factor in v0.md is
   referenced in the scoring schema
 
 Modified:
 
-- `README.md` — replace placeholder "How to run" with the real command
-- `specs/0001-foundation/tasks.md` — check off spec-0002 rows
-- `AGENTS.md` — point Gates section at real scripts
+- `README.md`: replace placeholder "How to run" with the real command
+- `specs/0001-foundation/tasks.md`: check off spec-0002 rows
+- `AGENTS.md`: point Gates section at real scripts
 
 ## Verification
 
